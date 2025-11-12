@@ -1,0 +1,179 @@
+/andreWitaXim-website
+│
+├── index.html       (Home)
+├── about.html       (About)
+├── music.html       (Music)
+├── contact.html     (Contact)
+├── style.css        (All styling)
+└── assets/          (images, background textures)
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #000;
+    color: #fff;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    z-index: 1000;
+}
+
+nav a {
+    margin: 0 20px;
+    font-weight: bold;
+    color: #fff;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ff00; /* neon green hover */
+}
+
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url('assets/spray-texture.jpg') no-repeat center center/cover;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 70px;
+    color: #00ff00;
+    text-shadow: 2px 2px 10px #0f0;
+    font-family: 'Impact', sans-serif;
+}
+
+header p {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+section {
+    padding: 100px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    margin: 10px;
+    background-color: #000;
+    border: 2px solid #00ff00;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #00ff00;
+    color: #000;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AndreWitaXim - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="music.html">Music</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <header>
+        <h1>AndreWitaXim</h1>
+        <p>Trap • Dark Rage • Underground</p>
+    </header>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AndreWitaXim - About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="music.html">Music</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section>
+        <h2>About AndreWitaXim</h2>
+        <p>Andreas Thomas, known as <strong>AndreWitaXim</strong>, is an underground artist signed to <strong>XIM Productions</strong>. Blending trap energy with dark, rage-fueled emotion, his sound cuts through the noise with raw intensity and unfiltered truth. Straight from the underground scene, AndreWitaXim represents hunger, power, and purpose — building his own lane one track at a time.</p>
+    </section>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AndreWitaXim - Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="music.html">Music</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section>
+        <h2>Listen to My Tracks</h2>
+        <button onclick="window.open('https://open.spotify.com/user/31l46rqynigkxynv6ks5piyvupja?si=y9PGEYqPS7acsMg83IxC5A')">Spotify</button>
+        <button onclick="window.open('https://music.apple.com/profile/AndreWitaXim')">Apple Music</button>
+        <button onclick="window.open('https://soundcloud.com/andreares-635689456?ref=instagram&p=i&c=1&si=5047B5CC494646AA87E50B2E6F183291&utm_source=instagram&utm_medium=story&utm_campaign=social_sharing')">SoundCloud</button>
+        <button onclick="window.open('https://youtube.com/@andrewitaxim?si=yJO-oNrBrUiaq6Bu')">YouTube</button>
+    </section>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AndreWitaXim - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="music.html">Music</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section>
+        <h2>Contact Me</h2>
+        <p>Instagram: <a href="https://instagram.com/andrewitaxim" target="_blank">@andrewitaxim</a></p>
+        <p>Email: <a href="mailto:andreares865@gmail.com">andreares865@gmail.com</a></p>
+    </section>
+</body>
+</html>
